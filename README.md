@@ -1,6 +1,6 @@
 # TinyGPT (ESP32-S3)
 
-> **Work in progress.** This is `v1.0`—a first working build proving an offline, from-scratch Transformer can take questions and stream replies over Serial on an ESP32-S3. The answers are still pretty rough; getting it running end-to-end came first.
+> **Work in progress.** This is `v1.0`—a first working build proving an offline, from-scratch Transformer can take questions and stream replies over Serial on an ESP32-S3. The answers suck still. Using it to learn how LLMs are built and mess with a microcontroller.
 
 A character-level GPT model trained in PyTorch on TinyStories + a small Q&A dataset, exported to raw FP32 weights, and run locally in C with a KV cache (no Wi-Fi, no cloud).
 
