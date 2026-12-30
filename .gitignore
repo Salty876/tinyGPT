@@ -1,0 +1,22 @@
+@'
+# ESP-IDF generated files
+tinyGPT_esp/build/
+tinyGPT_esp/managed_components/
+tinyGPT_esp/dependencies.lock
+tinyGPT_esp/sdkconfig
+tinyGPT_esp/sdkconfig.old
+
+# IDE & tool caches
+.vscode/
+.cache/
+.mypy_cache/
+__pycache__/
+*.pyc
+
+# Compiled binaries, datasets, and weights (use GitHub Releases for binaries)
+*.exe
+*.o
+*.bin
+*.pt
+tinyGPT_trainer/materials/
+'@ | Set-Content -Encoding utf8 .gitignore

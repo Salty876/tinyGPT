@@ -1,0 +1,5 @@
+@'
+torch
+numpy
+datasets
+'@ | Set-Content -Encoding utf8 tinyGPT_trainer\requirements.txt
